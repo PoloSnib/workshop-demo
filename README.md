@@ -1,0 +1,2 @@
+# workshop-demo
+Game project created in Snib AI Studio
